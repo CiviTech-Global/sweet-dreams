@@ -1,0 +1,54 @@
+{
+  "name": "sweet-dreams",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "db:generate": "drizzle-kit generate",
+    "format": "prettier --write .",
+    "preview:build": "node scripts/preview-build.mjs",
+    "preview:publish": "node scripts/preview-publish.mjs",
+    "preview:test": "playwright test -c playwright.preview.config.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/figtree": "^6.0.1",
+    "@fontsource/elsie": "^6.0.0",
+    "@fontsource/molle": "^6.0.0",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.5.3",
+    "nodemailer": "^11.4.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "stripe": "^23.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  }
+}
