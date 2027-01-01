@@ -18,7 +18,6 @@
     "db:generate": "drizzle-kit generate",
     "format": "prettier --write .",
     "preview:build": "node scripts/preview-build.mjs",
-    "preview:publish": "node scripts/preview-publish.mjs",
     "preview:test": "playwright test -c playwright.preview.config.ts"
   },
   "dependencies": {

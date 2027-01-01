@@ -20,15 +20,15 @@ To try ordering, sign in at `/admin`, open **Store**, tick **Accept online order
 
 ## Commands
 
-| Command                                                    | What it does                                                           |
-| ---------------------------------------------------------- | ---------------------------------------------------------------------- |
-| `npm run build`                                            | Production build                                                       |
-| `npm run typecheck`, `lint`                                | Static checks                                                          |
-| `npm test`                                                 | Business rules, orders, payments and uploads, on an in-memory database |
-| `npm run build && npm run e2e`                             | Browser, accessibility, SEO and security tests (needs Google Chrome)   |
-| `npm run format`                                           | Formats the source                                                     |
-| `npm run db:generate`                                      | Writes a migration after editing `src/server/schema.ts`                |
-| `npm run preview:build`, `preview:test`, `preview:publish` | Builds, checks and publishes the static preview on GitHub Pages        |
+| Command                                 | What it does                                                           |
+| --------------------------------------- | ---------------------------------------------------------------------- |
+| `npm run build`                         | Production build                                                       |
+| `npm run typecheck`, `lint`             | Static checks                                                          |
+| `npm test`                              | Business rules, orders, payments and uploads, on an in-memory database |
+| `npm run build && npm run e2e`          | Browser, accessibility, SEO and security tests (needs Google Chrome)   |
+| `npm run format`                        | Formats the source                                                     |
+| `npm run db:generate`                   | Writes a migration after editing `src/server/schema.ts`                |
+| `npm run preview:build`, `preview:test` | Builds and checks the static preview for GitHub Pages                  |
 
 ## Documentation
 

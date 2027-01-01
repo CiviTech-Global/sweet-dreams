@@ -54,10 +54,9 @@ Set `SMTP_URL` (such as `smtps://user:password@smtp.example.com`), `MAIL_FROM` a
 ```
 npm run preview:build      # writes .preview/out
 npm run preview:test       # checks it in Chrome
-npm run preview:publish    # replaces the gh-pages branch, which GitHub Pages serves
 ```
 
-This is a showcase, not the shop. The build copies the source without the staff area and API, and turns every public page into a file. The basket uses the same pricing and calendar rules as the server, but in the browser. It always shows the starting menu, not changes made in a running shop's admin. Publishing is a manual step: pushing code does not update the preview.
+This is a showcase, not the shop. The build copies the source without the staff area and API, and turns every public page into a file. The basket uses the same pricing and calendar rules as the server, but in the browser. It always shows the starting menu, not changes made in a running shop's admin. Every push to `main` builds it, runs the unit and preview tests, and publishes it only if they pass (`.github/workflows/pages.yml`). In the repository settings, Pages must have GitHub Actions as its source.
 
 For another address, run `npm run preview:build https://owner.github.io/repository`. `preview:test` expects the default address.
 
